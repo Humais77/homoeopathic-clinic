@@ -17,7 +17,7 @@ export function FounderCeoClient() {
             <div className="relative overflow-hidden rounded-[20px] sm:rounded-[24px]">
               <Image
                 src={SITE_ASSETS.founder}
-                alt="Founder and CEO - Heal By Nature"
+                alt="Founder and CEO - Homeopathic Clinic"
                 width={600}
                 height={650}
                 priority

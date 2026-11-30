@@ -3,9 +3,9 @@ import { PageHero } from "@/src/components/sections/PageHero";
 import { EMERGENCY_CONTACT } from "@/src/lib/constants";
 
 export const metadata = {
-  title: "Emergency Contact - Heal By Nature",
+  title: "Emergency Contact - Homeopathic Clinic",
   description:
-    "Contact Heal By Nature directly for urgent assistance.",
+    "Contact Homeopathic Clinic directly for urgent assistance.",
 };
 
 export default function EmergencyPage() {

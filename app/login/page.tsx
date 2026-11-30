@@ -137,7 +137,7 @@ export default function LoginPage() {
               </h1>
 
               <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-gray-100 sm:text-lg lg:mx-0">
-                Welcome to Heal By Nature. Experience personalized
+                Welcome to Homeopathic Clinic. Experience personalized
                 homeopathic care designed around your individual needs
                 and your body's natural healing process.
               </p>
@@ -190,7 +190,7 @@ export default function LoginPage() {
                   </h2>
 
                   <p className="mt-2 text-sm leading-relaxed text-gray-500">
-                    Sign in to your Heal By Nature account to continue.
+                    Sign in to your Homeopathic Clinic account to continue.
                   </p>
                 </div>
 
@@ -282,7 +282,7 @@ export default function LoginPage() {
 
                   <div className="relative flex justify-center">
                     <span className="bg-white px-3 text-xs text-gray-400">
-                      New to Heal By Nature?
+                      New to Homeopathic Clinic?
                     </span>
                   </div>
                 </div>

@@ -3,9 +3,9 @@ import { PageHero } from "@/src/components/sections/PageHero";
 import { DoctorsSpecialistsClient } from "@/src/components/sections/DoctorsSpecialistsClient";
 
 export const metadata = {
-  title: "Our Team | Heal By Nature",
+  title: "Our Team | Homeopathic Clinic",
   description:
-    "Meet the qualified doctors and specialists at Heal By Nature.",
+    "Meet the qualified doctors and specialists at Homeopathic Clinic.",
 };
 
 export default async function OurTeamPage() {

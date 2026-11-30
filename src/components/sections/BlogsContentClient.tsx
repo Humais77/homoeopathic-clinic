@@ -110,7 +110,7 @@ export function BlogsContentClient() {
                 ) : (
                   <div className="w-full h-full flex items-center justify-center bg-gray-100">
                     <span className="text-gray-400">
-                      Heal By Nature
+                      Homeopathic Clinic
                     </span>
                   </div>
                 )}

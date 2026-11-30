@@ -13,7 +13,7 @@ export function AboutHomeClient() {
             <div className="relative overflow-hidden rounded-[20px] sm:rounded-[24px]">
               <Image
                 src={SITE_ASSETS.hero}
-                alt="Heal By Nature - About Us"
+                alt="Homeopathic Clinic - About Us"
                 width={600}
                 height={650}
                 priority

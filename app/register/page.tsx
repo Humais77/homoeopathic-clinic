@@ -109,7 +109,7 @@ export default function RegisterPage() {
                   </h2>
 
                   <p className="mt-2 text-sm leading-relaxed text-gray-500">
-                    Create your Heal By Nature account and
+                    Create your Homeopathic Clinic account and
                     begin your personalized healthcare journey.
                   </p>
                 </div>
@@ -274,7 +274,7 @@ export default function RegisterPage() {
               </h1>
 
               <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-gray-100 sm:text-lg lg:ml-auto lg:mr-0">
-                Join Heal By Nature and experience personalized
+                Join Homeopathic Clinic and experience personalized
                 homeopathic care focused on understanding you,
                 your needs, and your natural path to better health.
               </p>

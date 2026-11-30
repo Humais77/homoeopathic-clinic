@@ -89,7 +89,7 @@ export function MeetingInterface({ meetingType, hasAudio, hasVideo }: Props) {
       {/* Header */}
       <header className="flex items-center justify-between border-b border-white/10 px-6 py-4 text-white">
         <div>
-          <h1 className="text-lg font-semibold">Heal By Nature</h1>
+          <h1 className="text-lg font-semibold">Homeopathic Clinic</h1>
           <p className="text-xs text-white/60">Private Consultation</p>
         </div>
 

@@ -473,7 +473,7 @@ export default function AdminDashboardPage() {
 
               <div>
                 <p className="text-sm font-semibold text-white">
-                  Heal By Nature
+                  Homeopathic Clinic
                 </p>
                 <p className="text-xs text-slate-400">
                   Administration Panel

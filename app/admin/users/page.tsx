@@ -384,7 +384,7 @@ export default function AdminUsersPage() {
           <div className="flex min-h-[76px] items-center justify-between gap-4">
             <div>
               <p className="text-sm font-semibold">
-                Heal By Nature
+                Homeopathic Clinic
               </p>
               <p className="text-xs text-slate-400">
                 User Management

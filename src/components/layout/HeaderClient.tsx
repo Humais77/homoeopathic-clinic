@@ -196,7 +196,7 @@ export function HeaderClient() {
             >
               <Image
                 src={SITE_ASSETS.logo}
-                alt="Heal By Nature"
+                alt="Homeopathic Clinic"
                 width={70}
                 height={70}
                 className="h-[107px] w-[106px] object-contain"
@@ -476,7 +476,7 @@ export function HeaderClient() {
               >
                 <Image
                   src={SITE_ASSETS.logo}
-                  alt="Heal By Nature"
+                  alt="Homeopathic Clinic"
                   width={40}
                   height={40}
                   className="h-10 w-10 object-contain"

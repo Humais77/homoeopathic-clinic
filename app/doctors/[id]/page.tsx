@@ -26,15 +26,15 @@ export async function generateMetadata({ params }: Props) {
 
   if (!doctor) {
     return {
-      title: "Doctor Not Found | Heal By Nature",
+      title: "Doctor Not Found | Homeopathic Clinic",
     };
   }
 
   return {
-    title: `${doctor.name} | Heal By Nature`,
+    title: `${doctor.name} | Homeopathic Clinic`,
     description:
       doctor.description ||
-      `${doctor.name} - ${doctor.specialization || "Homeopathic Specialist"} at Heal By Nature.`,
+      `${doctor.name} - ${doctor.specialization || "Homeopathic Specialist"} at Homeopathic Clinic.`,
   };
 }
 
@@ -108,7 +108,7 @@ export default async function DoctorDetailsPage({
             {/* Basic Information */}
             <div className="text-center md:text-left">
               <p className="text-sm font-semibold uppercase tracking-wider text-[#45a94a]">
-                Heal By Nature
+                Homeopathic Clinic
               </p>
 
               <h1 className="mt-2 text-3xl font-bold sm:text-4xl md:text-5xl">

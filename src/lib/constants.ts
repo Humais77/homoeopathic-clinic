@@ -1,6 +1,6 @@
 import type { MeetingType } from "@/src/components/sections/appointment/AppointmentBookingProvider";
 export const WHY_HEAL_BY_NATURE = {
-  title: "Why Heal By Nature?",
+  title: "Why Homeopathic Clinic?",
   subtitle:
     "Discover the intersection of natural wisdom and medical precision.",
 
@@ -46,8 +46,8 @@ export const WHY_HEAL_BY_NATURE = {
 
 export const FOOTER = {
   description: "Experience personalized homeopathic treatment tailored to your genetic blueprint. We blend traditional wisdom with modern science to restore your body's natural balance.",
-  tagline: "Heal By Nature",
-  copyright: "©2026 | Privacy Policies @healbynature",
+  tagline: "Homeopathic Clinic",
+  copyright: "©2026 | Privacy Policies @homeopathicclinic",
 };
 
 // Main navigation links
@@ -70,7 +70,7 @@ export const ABOUT_DROPDOWN_LINKS = [
 export const ABOUT_HOME = {
   title: "About Us",
   subtitle: "Healing Naturally. Caring Completely.",
-  description: `At Heal By Nature, we are dedicated to transforming lives through the power of natural healing and personalized homeopathic care. We believe every individual is unique, which is why our treatments focus on addressing the underlying causes of illness rather than simply managing symptoms. By blending the wisdom of traditional homeopathy with modern medical understanding, we deliver safe, non-invasive, and holistic healthcare solutions tailored to each patient's needs. Our mission is to help individuals and families achieve lasting wellness, restore balance, and enjoy a healthier future through compassionate care and clinical excellence.`,
+  description: `At Homeopathic Clinic, we are dedicated to transforming lives through the power of natural healing and personalized homeopathic care. We believe every individual is unique, which is why our treatments focus on addressing the underlying causes of illness rather than simply managing symptoms. By blending the wisdom of traditional homeopathy with modern medical understanding, we deliver safe, non-invasive, and holistic healthcare solutions tailored to each patient's needs. Our mission is to help individuals and families achieve lasting wellness, restore balance, and enjoy a healthier future through compassionate care and clinical excellence.`,
   stats: {
     years: "25+",
     label: "Years of Clinical Excellence in The Natural Medicine",
@@ -126,7 +126,7 @@ export const CONSULTATION = {
     },
     email: {
       label: "Email",
-      address: "hello@healbynature.com",
+      address: "hello@homeopathicclinic.com",
     },
     whatsapp: {
       label: "WhatsApp",
@@ -438,7 +438,7 @@ export const CONTACT_INFO = {
 
   email: {
     label: "Email",
-    details: "hello@healbynature.com",
+    details: "hello@homeopathicclinic.com",
   },
 };
 

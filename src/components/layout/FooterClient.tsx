@@ -18,7 +18,7 @@ export function FooterClient() {
           >
             <Image
               src={SITE_ASSETS.footerLogo}
-              alt="Heal By Nature"
+              alt="Homeopathic Clinic"
               width={70}
               height={70}
               priority
@@ -82,7 +82,7 @@ export function FooterClient() {
       2xl:text-[110px]
     "
           >
-            Heal By Nature
+            Homeopathic Clinic
           </span>
         </div>
 

@@ -35,10 +35,10 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${treatment.name} - Heal By Nature`,
+    title: `${treatment.name} - Homeopathic Clinic`,
     description:
       treatment.description ||
-      `Learn more about ${treatment.name} at Heal By Nature.`,
+      `Learn more about ${treatment.name} at Homeopathic Clinic.`,
   };
 }
 

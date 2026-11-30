@@ -3,9 +3,9 @@ import { ContactInfo } from "@/src/components/sections/contact/ContactInfo";
 import { CONTACT_INFO } from "@/src/lib/constants";
 
 export const metadata = {
-  title: "Contact Us - Heal By Nature",
+  title: "Contact Us - Homeopathic Clinic",
   description:
-    "Contact Heal By Nature for clinic information, directions, phone, WhatsApp and email.",
+    "Contact Homeopathic Clinic for clinic information, directions, phone, WhatsApp and email.",
 };
 
 export default function ContactPage() {

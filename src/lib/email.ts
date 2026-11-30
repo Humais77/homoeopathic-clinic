@@ -25,9 +25,9 @@ export async function sendVerificationEmail({
     `${appUrl}/verify-email?token=${encodeURIComponent(token)}`;
 
   await transporter.sendMail({
-    from: `"Heal By Nature" <${process.env.EMAIL_USER}>`,
+    from: `"Homeopathic Clinic" <${process.env.EMAIL_USER}>`,
     to: email,
-    subject: "Verify your Heal By Nature email",
+    subject: "Verify your Homeopathic Clinic email",
     html: `
       <!DOCTYPE html>
       <html>
@@ -59,7 +59,7 @@ export async function sendVerificationEmail({
               color:white;
             ">
               <h1 style="margin:0;">
-                Heal By Nature
+                Homeopathic Clinic
               </h1>
 
               <p style="margin:10px 0 0;">
@@ -87,7 +87,7 @@ export async function sendVerificationEmail({
                 color:#4b5563;
                 line-height:1.7;
               ">
-                Thank you for creating your Heal By Nature account.
+                Thank you for creating your Homeopathic Clinic account.
                 Please verify your email address to activate your account.
               </p>
 
@@ -136,7 +136,7 @@ export async function sendVerificationEmail({
               color:#9ca3af;
               font-size:12px;
             ">
-              © ${new Date().getFullYear()} Heal By Nature
+              © ${new Date().getFullYear()} Homeopathic Clinic
             </div>
 
           </div>
@@ -168,12 +168,12 @@ export async function sendPasswordResetEmail({
 
   await transporter.sendMail({
     from:
-      `"Heal By Nature" <${process.env.EMAIL_USER}>`,
+      `"Homeopathic Clinic" <${process.env.EMAIL_USER}>`,
 
     to: email,
 
     subject:
-      "Reset your Heal By Nature password",
+      "Reset your Homeopathic Clinic password",
 
     html: `
       <!DOCTYPE html>
@@ -200,7 +200,7 @@ export async function sendPasswordResetEmail({
               color:white;
             ">
               <h1>
-                Heal By Nature
+                Homeopathic Clinic
               </h1>
             </div>
 
@@ -216,7 +216,7 @@ export async function sendPasswordResetEmail({
 
               <p>
                 We received a request to reset
-                your Heal By Nature account password.
+                your Homeopathic Clinic account password.
               </p>
 
               <div style="

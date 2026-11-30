@@ -157,7 +157,7 @@ export default function AdminPharmaciesPage() {
 
       formData.append(
         "folder",
-        "heal-by-nature/pharmacies"
+        "homeopathic-clinic/pharmacies"
       );
 
       const response = await fetch(

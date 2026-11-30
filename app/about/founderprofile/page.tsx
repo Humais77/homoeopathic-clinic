@@ -3,9 +3,9 @@ import { PageHero } from "@/src/components/sections/PageHero";
 import { FounderCeoClient } from "@/src/components/sections/FounderCeoClient";
 
 export const metadata: Metadata = {
-  title: "Founder Profile | Heal By Nature",
+  title: "Founder Profile | Homeopathic Clinic",
   description:
-    "Learn about the founder and vision behind Heal By Nature and our commitment to personalized natural healthcare.",
+    "Learn about the founder and vision behind Homeopathic Clinic and our commitment to personalized natural healthcare.",
 };
 
 export default function FounderProfilePage() {
@@ -14,7 +14,7 @@ export default function FounderProfilePage() {
       <PageHero
         title="Founder Profile"
         subtitle="Our Founder"
-        description="Meet the founder behind Heal By Nature and discover the vision that guides our approach to natural healing."
+        description="Meet the founder behind Homeopathic Clinic and discover the vision that guides our approach to natural healing."
       />
 
       <FounderCeoClient />

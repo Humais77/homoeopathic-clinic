@@ -66,9 +66,9 @@ const steps = [
 ];
 
 export const metadata = {
-  title: "Online Consultation - Heal By Nature",
+  title: "Online Consultation - Homeopathic Clinic",
   description:
-    "Learn about online consultations with Heal By Nature and choose your preferred video consultation platform.",
+    "Learn about online consultations with Homeopathic Clinic and choose your preferred video consultation platform.",
 };
 
 export default function OnlineConsultationPage() {

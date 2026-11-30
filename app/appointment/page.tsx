@@ -3,9 +3,9 @@ import { AppointmentBooking } from "@/src/components/sections/appointment/Appoin
 import { AppointmentBookingProvider } from "@/src/components/sections/appointment/AppointmentBookingProvider";
 
 export const metadata = {
-  title: "Book an Appointment - Heal By Nature",
+  title: "Book an Appointment - Homeopathic Clinic",
   description:
-    "Book a clinic visit or online consultation with Heal By Nature.",
+    "Book a clinic visit or online consultation with Homeopathic Clinic.",
 };
 
 type Props = {

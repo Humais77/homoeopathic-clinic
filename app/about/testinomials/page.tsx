@@ -3,9 +3,9 @@ import { PageHero } from "@/src/components/sections/PageHero";
 import { TestimonialsClient } from "@/src/components/sections/TestimonialsClient";
 
 export const metadata: Metadata = {
-  title: "Testimonials | Heal By Nature",
+  title: "Testimonials | Homeopathic Clinic",
   description:
-    "Read what our clients have to say about their experience with Heal By Nature.",
+    "Read what our clients have to say about their experience with Homeopathic Clinic.",
 };
 
 export default function TestimonialsPage() {
@@ -14,7 +14,7 @@ export default function TestimonialsPage() {
       <PageHero
         title="Testimonials"
         subtitle="Patient Experiences"
-        description="Discover what our clients have to say about their experience with Heal By Nature."
+        description="Discover what our clients have to say about their experience with Homeopathic Clinic."
       />
 
       <TestimonialsClient />
