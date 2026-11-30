@@ -123,7 +123,7 @@ model Treatment {
   imagePublicId String?
   reviewedAt    DateTime?
   reviewedById  String?
-  slug          String?
+  slug String? @unique
   status        TreatmentStatus       @default(DRAFT)
   consultations ConsultationInquiry[]
   author        User?                 @relation(fields: [authorId], references: [id])
