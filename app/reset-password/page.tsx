@@ -6,10 +6,11 @@ import {
 } from "next/navigation";
 
 import {
+  Suspense,
   useState,
 } from "react";
 
-export default function ResetPasswordPage() {
+function ResetPasswordPageContent() {
   const searchParams =
     useSearchParams();
 
@@ -176,5 +177,18 @@ export default function ResetPasswordPage() {
         </form>
       </div>
     </div>
+  );
+}
+export default function ResetPasswordPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-screen items-center justify-center bg-gray-50">
+          <div className="h-12 w-12 animate-spin rounded-full border-4 border-green-600 border-t-transparent" />
+        </div>
+      }
+    >
+      <ResetPasswordPageContent />
+    </Suspense>
   );
 }

@@ -33,10 +33,19 @@ async function main() {
   console.log('🌱 Seeding treatments...');
 
   for (const name of treatments) {
-    await prisma.treatment.upsert({
+    const existing = await prisma.treatment.findFirst({
       where: { name },
-      update: {},
-      create: { name, isActive: true },
+    });
+
+    if (existing) continue;
+
+    await prisma.treatment.create({
+      data: {
+        name,
+        isActive: true,
+        // If you want the seed to also populate slug, do it here:
+        // slug: name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+      },
     });
   }
 

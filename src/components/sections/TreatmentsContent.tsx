@@ -1,3 +1,4 @@
+
 import { prisma } from "@/src/lib/prisma";
 import { TreatmentsContentClient } from "./TreatmentsContentClient";
 
@@ -6,6 +7,9 @@ export async function TreatmentsContent() {
     where: {
       status: "PUBLISHED",
       isActive: true,
+      slug: {
+        not: null,
+      },
     },
     select: {
       id: true,
@@ -22,7 +26,10 @@ export async function TreatmentsContent() {
 
   return (
     <TreatmentsContentClient
-      treatments={treatments}
+      treatments={treatments.map((treatment) => ({
+        ...treatment,
+        slug: treatment.slug!,
+      }))}
     />
   );
 }

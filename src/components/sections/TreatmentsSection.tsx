@@ -1,3 +1,4 @@
+
 import { prisma } from "@/src/lib/prisma";
 
 import {
@@ -10,6 +11,9 @@ export async function TreatmentsSection() {
     where: {
       status: "PUBLISHED",
       isActive: true,
+      slug: {
+        not: null,
+      },
     },
 
     select: {
@@ -32,7 +36,7 @@ export async function TreatmentsSection() {
     treatments.map((treatment) => ({
       id: treatment.id,
       name: treatment.name,
-      slug: treatment.slug,
+      slug: treatment.slug!,
       description: treatment.description,
       image: treatment.image,
       category: treatment.category,

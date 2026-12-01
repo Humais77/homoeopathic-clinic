@@ -28,10 +28,12 @@ import {
 export async function POST(
   request: NextRequest
 ) {
-  const rateLimit =
-    await resetPasswordRateLimit.limit(
-      request.ip || "unknown"
-    );
+ const ip =
+  request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+  request.headers.get("x-real-ip") ||
+  "unknown";
+
+const rateLimit = await resetPasswordRateLimit.limit(ip);
 
   if (!rateLimit.success) {
     return NextResponse.json(

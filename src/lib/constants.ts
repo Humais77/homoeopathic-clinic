@@ -1,4 +1,8 @@
 import type { MeetingType } from "@/src/components/sections/appointment/AppointmentBookingProvider";
+
+import type {
+  MeetingType as ContactMeetingType,
+} from "@/src/components/sections/contact/ContactBookingProvider";
 export const WHY_HEAL_BY_NATURE = {
   title: "Why Homeopathic Clinic?",
   subtitle:
@@ -49,7 +53,93 @@ export const FOOTER = {
   tagline: "Homeopathic Clinic",
   copyright: "©2026 | Privacy Policies @homeopathicclinic",
 };
+export const CONTACT_APPOINTMENT = {
+  title: "How would you like to meet?",
 
+ meetingTypes: [
+  {
+    id: "video",
+    title: "Video Consultation",
+    description:
+      "Speak with our specialist through a private video call.",
+    type: "video",
+  },
+  {
+    id: "voice",
+    title: "Voice Consultation",
+    description:
+      "Speak directly with our specialist through a private voice call.",
+    type: "voice",
+  },
+  {
+    id: "clinic",
+    title: "Clinic Visit",
+    description:
+      "Visit our clinic for an in-person consultation.",
+    type: "clinic",
+  },
+] satisfies {
+  id: ContactMeetingType;
+  title: string;
+  description: string;
+  type: string;
+}[],
+
+  specialist: {
+    name: "Dr. Elena Vane",
+    qualification: "Botanical Medicine Specialist",
+    experience: "15 years experience in Phytotherapy",
+    image: "/images/doctors/doctor-1.png",
+  },
+
+  slots: [
+    "09:00 AM",
+    "11:45 AM",
+    "02:30 PM",
+    "7:50 PM",
+    "8:35 PM",
+    "9:14 PM" ,
+    "10:47 PM"
+  ],
+
+  form: {
+    namePlaceholder: "John Doe",
+    emailPlaceholder: "john@example.com",
+    concernsPlaceholder:
+      "I have been experiencing persistent fatigue and would like to explore herbal remedies...",
+  },
+};
+export const CONTACT_CONNECTION = {
+  title: "How would you like to connect?",
+  subtitle: "Choose your preferred consultation method. All platforms are fully encrypted and secure.",
+
+  methods: [
+    {
+      id: "livekit",
+      title: "LiveKit Video",
+      description: "Direct browser-based video call.",
+      type: "video",
+    },
+    {
+      id: "zoom",
+      title: "Zoom",
+      description: "Professional conferencing.",
+      type: "zoom",
+    },
+    {
+      id: "google_meet",
+      title: "Google Meet",
+      description: "Direct browser access.",
+      type: "video",
+    },
+    {
+      id: "phone",
+      title: "Voice Call",
+      description: "Clear audio-only session.",
+      type: "phone",
+    },
+  ],
+};
 // Main navigation links
 export const NAV_LINKS = [
   { href: '/', label: 'Home' },
